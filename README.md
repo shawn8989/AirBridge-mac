@@ -1,6 +1,6 @@
 # Wield Host
 
-**The macOS companion for [Wield](https://github.com/shawn8989/AirPad)** —
+**The macOS companion for [Wield](https://shawn8989.github.io/AirBridge-mac/)** —
 turn your iPhone into a trackpad, keyboard, Wii-style air mouse, and camera
 hand-gesture controller for your Mac.
 
